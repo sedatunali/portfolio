@@ -1,0 +1,1496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seda Tunali | UX &amp; Interaction Designer</title>
+  <meta
+    name="description"
+    content="Portfolio of Seda Tunali, Interaction & UX Designer in Zurich. Turning complex, rule-heavy workflows into intuitive, scalable products across web, desktop, mobile-responsive, and spatial platforms."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ======================================================================
+       STICKY HEADER
+       ====================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Seda Tunali, Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Seda Tunali</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#work" class="nav-link" data-nav="work">Work</a>
+        <a href="#about" class="nav-link" data-nav="about">About</a>
+        <a
+          href="https://www.linkedin.com/in/tunalis/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="nav-link nav-hide-mobile"
+        >
+          LinkedIn ↗
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          id="print-pdf-btn"
+          type="button"
+          class="icon-btn"
+          title="Print or Save as PDF"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M6 9V2h12v7" />
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+            <rect x="6" y="14" width="12" height="8" />
+          </svg>
+          <span class="nav-hide-mobile">Save PDF</span>
+        </button>
+
+        <button
+          id="theme-toggle"
+          type="button"
+          class="icon-btn icon-only"
+          aria-label="Switch to dark mode"
+          title="Toggle light / dark mode"
+        >
+          <svg class="theme-icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg class="theme-icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====================================================================
+         VIEW 0: HOME (Hero + 4 Selected Case Studies + About & Capabilities)
+         ==================================================================== -->
+    <div id="view-home" class="view is-active">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <div class="eyebrow">Interaction &amp; UX Designer · Zurich, Switzerland</div>
+            <h1 class="hero-title">
+              Turning complex, rule-heavy workflows into intuitive tools.
+            </h1>
+            <p class="hero-lead">
+              UX Designer with 5+ years of experience at Roche Diagnostics taking products
+              from concept to shipped release across web, desktop, mobile-responsive, and
+              spatial platforms. I pair user research, design systems, and rapid Figma &amp;
+              AI-assisted prototyping so teams can align early and users don't need a manual
+              to get their job done.
+            </p>
+          </div>
+
+          <aside class="portrait-card">
+            <img
+              src="assets/headshot.jpg"
+              alt="Portrait of Seda Tunali"
+              class="portrait-img"
+            />
+          </aside>
+        </div>
+      </section>
+
+      <!-- Selected Work (4 Core Case Studies) -->
+      <section id="work" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <div class="eyebrow">Selected Work · 01–04</div>
+              <h2 class="section-title">Featured Case Studies</h2>
+              <p class="section-subtitle">
+                End-to-end interaction design, global workflow simplification, design systems, and spatial validation.
+              </p>
+            </div>
+          </div>
+
+          <div class="work-list">
+            <!-- Case Study Card 01 -->
+            <a href="#navify-monitoring" class="project-card">
+              <div class="project-media media-contain">
+                <img
+                  src="assets/navify-v107.jpg"
+                  alt="navify Monitoring v1.07 redesigned clinical dashboard"
+                />
+              </div>
+              <div class="project-body">
+                <div>
+                  <div class="project-index">01 · Interaction Design &amp; Design Systems</div>
+                  <h3 class="project-title">navify® Monitoring</h3>
+                  <p class="project-summary">
+                    Transformed a noisy, read-only clinical lab monitor into a scannable,
+                    interactive triage tool across 4 shipped releases, co-leading the
+                    migration to the navify® design system alongside continuous international research.
+                  </p>
+                  <div class="metric-pills">
+                    <span class="pill pill-accent">4 Shipped Releases (v1.04–v1.07)</span>
+                    <span class="pill">6 Redesigned + 4 New Components</span>
+                    <span class="pill">Web &amp; Desktop</span>
+                  </div>
+                </div>
+                <span class="card-cta">
+                  Read case study
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12h14M13 5l7 7-7 7" />
+                  </svg>
+                </span>
+              </div>
+            </a>
+
+            <!-- Case Study Card 02 -->
+            <a href="#global-launch-platform" class="project-card">
+              <div class="project-media media-clean">
+                <img
+                  src="assets/lph-design-guidance.png"
+                  alt="Design System Adoption Guidance overview authored for Global Launch Platform"
+                />
+              </div>
+              <div class="project-body">
+                <div>
+                  <div class="project-index">02 · Global Workflow Redesign &amp; Research</div>
+                  <h3 class="project-title">Global Launch Platform</h3>
+                  <p class="project-summary">
+                    Led two research-to-delivery cycles across EMEA, LATAM, and APAC to
+                    resolve regional adoption barriers, streamline core workflows, and author
+                    the platform's first design-system adoption guidance.
+                  </p>
+                  <div class="metric-pills">
+                    <span class="pill pill-accent">15 Qualitative Sessions</span>
+                    <span class="pill">EMEA · LATAM · APAC</span>
+                    <span class="pill">3+ Months Dev Time Saved</span>
+                  </div>
+                </div>
+                <span class="card-cta">
+                  Read case study
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12h14M13 5l7 7-7 7" />
+                  </svg>
+                </span>
+              </div>
+            </a>
+
+            <!-- Case Study Card 03 -->
+            <a href="#immersive-stage" class="project-card">
+              <div class="project-media">
+                <img
+                  src="assets/immersive-tablet.jpg"
+                  alt="Lab user controlling 1:1 projected lab wall via spatial simulation tablet interface"
+                />
+              </div>
+              <div class="project-body">
+                <div>
+                  <div class="project-index">03 · 0→1 Platform Productization &amp; Spatial UX</div>
+                  <h3 class="project-title">Immersive Stage</h3>
+                  <p class="project-summary">
+                    Productized a manual 1:1 spatial demo room into a self-serve enterprise
+                    simulation platform, designing its remote-control dashboard, intake SOPs,
+                    and lightweight Figma &amp; AI prototyping pipelines to triple annual usage.
+                  </p>
+                  <div class="metric-pills">
+                    <span class="pill pill-accent">39% Self-Serve (Up from 0%)</span>
+                    <span class="pill">3× Annual Usage (36 Sessions)</span>
+                    <span class="pill">Figma &amp; AI Prototyping</span>
+                  </div>
+                </div>
+                <span class="card-cta">
+                  Read case study
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12h14M13 5l7 7-7 7" />
+                  </svg>
+                </span>
+              </div>
+            </a>
+
+            <!-- Case Study Card 04 -->
+            <a href="#cx-lab" class="project-card">
+              <div class="project-media">
+                <img
+                  src="assets/cxlab-vr-session.jpg"
+                  alt="Seda Tunali moderating a live VR usability testing session in CX Lab"
+                  style="object-position: center 22%;"
+                />
+              </div>
+              <div class="project-body">
+                <div>
+                  <div class="project-index">04 · UX Research Ops, VR Prototyping &amp; IA</div>
+                  <h3 class="project-title">CX Lab &amp; Spatial Validation</h3>
+                  <p class="project-summary">
+                    Built and scaled Roche's internal UX validation service across R&amp;D
+                    portfolios, growing the active participant pool 14× while pioneering VR
+                    usability studies and spatial prototyping to catch UX flaws before code.
+                  </p>
+                  <div class="metric-pills">
+                    <span class="pill pill-accent">50 → 700+ Test Pool (14×)</span>
+                    <span class="pill">60+ Studies / Year</span>
+                    <span class="pill">VR &amp; Spatial Validation</span>
+                  </div>
+                </div>
+                <span class="card-cta">
+                  Read case study
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M5 12h14M13 5l7 7-7 7" />
+                  </svg>
+                </span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- About, Experience & Skills -->
+      <section id="about" class="section section-subtle">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <div class="eyebrow">Background &amp; Craft</div>
+              <h2 class="section-title">How I Work</h2>
+              <p class="section-subtitle">
+                Hands-on interaction design grounded in user evidence, clear systems, and tight collaboration with PMs and engineers.
+              </p>
+            </div>
+          </div>
+
+          <div class="about-grid">
+            <div>
+              <p class="case-p" style="margin-bottom: 28px;">
+                For the past five years at Roche Diagnostics, I've designed software for
+                clinical labs, global product launch teams, and our spatial validation
+                platform. Most of my work is taking messy, rule-heavy workflows and hiding
+                that complexity behind clean, calm interfaces. I work daily inside design
+                systems, switch between Figma and quick interactive prototypes built with
+                Claude Code, Antigravity, and Gemini to align early with engineering, and
+                build the SOPs that let teams test continuously on their own.
+              </p>
+
+              <div class="timeline">
+                <div class="timeline-item">
+                  <div class="timeline-date">Jan 2026 – Present · Rotkreuz, Switzerland</div>
+                  <h3 class="timeline-role">UX Designer &amp; Spatial Platform Lead</h3>
+                  <p class="timeline-org">Roche Diagnostics (Contract via GI Group)</p>
+                  <p class="timeline-desc">
+                    Led end-to-end UX redesign of the Global Launch Platform across EMEA,
+                    LATAM, and APAC; own the Immersive Stage spatial simulation platform,
+                    remote-control dashboard, intake SOPs, and lightweight Figma/AI prototyping workflows.
+                  </p>
+                </div>
+
+                <div class="timeline-item">
+                  <div class="timeline-date">Apr 2022 – Jan 2026 · Rotkreuz, Switzerland</div>
+                  <h3 class="timeline-role">UX Designer &amp; Acting CX Lab Lead</h3>
+                  <p class="timeline-org">Roche Diagnostics (Contract via GI Group)</p>
+                  <p class="timeline-desc">
+                    Designed user flows, wireframes, and high-fidelity prototypes for navify®
+                    Monitoring across 4 shipped releases (v1.04–v1.07); co-led the design system
+                    migration; directed 3 UX specialists and scaled the test pool 14× to 700+.
+                  </p>
+                </div>
+
+                <div class="timeline-item">
+                  <div class="timeline-date">Jun 2021 – Apr 2022 · Rotkreuz, Switzerland</div>
+                  <h3 class="timeline-role">UX Designer (Intern) - Spatial Tooling &amp; CX Operations</h3>
+                  <p class="timeline-org">Roche Diagnostics</p>
+                  <p class="timeline-desc">
+                    Co-designed a Unity-based self-service spatial lab builder and built the
+                    internal usability testing service from scratch: SOPs, intake templates, and initial participant pool.
+                  </p>
+                </div>
+
+                <div class="timeline-item">
+                  <div class="timeline-date">2017 – 2021 · Lucerne University of Applied Sciences and Arts</div>
+                  <h3 class="timeline-role">B.Sc. Business Information Technology (Major: HCI Design)</h3>
+                  <p class="timeline-org">Thesis with Swisscom AG · Grade: 5.0 / 6.0</p>
+                  <p class="timeline-desc">
+                    Empirical Evaluation of Conversational UX: Voice Assistant Testing Methods &amp; Prototyping Tools.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="skills-stack">
+              <div class="skill-group">
+                <h3 class="skill-group-title">Interaction &amp; Product Design</h3>
+                <div class="skill-tags">
+                  <span class="skill-tag">End-to-End User Flows</span>
+                  <span class="skill-tag">Wireframing</span>
+                  <span class="skill-tag">Storyboarding</span>
+                  <span class="skill-tag">High-Fidelity Prototyping</span>
+                  <span class="skill-tag">Information Architecture</span>
+                  <span class="skill-tag">Design Systems</span>
+                  <span class="skill-tag">Multi-Platform UX (Web, Mobile, Desktop, XR)</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <h3 class="skill-group-title">Research &amp; Cross-Functional Execution</h3>
+                <div class="skill-tags">
+                  <span class="skill-tag">Usability Testing</span>
+                  <span class="skill-tag">Contextual Inquiry</span>
+                  <span class="skill-tag">A/B &amp; Tree Testing</span>
+                  <span class="skill-tag">SOPs &amp; Workflow Design</span>
+                  <span class="skill-tag">PM, Eng, UXR &amp; Content Collaboration</span>
+                  <span class="skill-tag">Design QA</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <h3 class="skill-group-title">Tools &amp; AI Prototyping Workflows</h3>
+                <div class="skill-tags">
+                  <span class="skill-tag">Figma</span>
+                  <span class="skill-tag">Claude Code</span>
+                  <span class="skill-tag">Antigravity</span>
+                  <span class="skill-tag">Gemini</span>
+                  <span class="skill-tag">Unity</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <h3 class="skill-group-title">Languages</h3>
+                <div class="skill-tags">
+                  <span class="skill-tag">English (C2 / Fluent)</span>
+                  <span class="skill-tag">German (Native)</span>
+                  <span class="skill-tag">Turkish (Native)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ====================================================================
+         VIEW 1: CASE STUDY 01: NAVIFY MONITORING
+         ==================================================================== -->
+    <article id="view-navify-monitoring" class="view">
+      <div class="container">
+        <div class="case-topbar">
+          <a href="#work" class="back-link">← Back to all case studies</a>
+        </div>
+
+        <header class="case-header">
+          <div class="eyebrow">Case Study 01 · Interaction Design &amp; Design Systems</div>
+          <h1 class="case-title">navify® Monitoring</h1>
+          <p class="case-subtitle">
+            Redesigning a dense, read-only clinical lab monitor into an interactive,
+            high-contrast triage tool across 4 shipped releases, co-leading the navify®
+            design system migration alongside continuous field and remote research.
+          </p>
+
+          <div class="case-meta-grid">
+            <div>
+              <div class="meta-label">Role</div>
+              <div class="meta-value">UX Designer</div>
+            </div>
+            <div>
+              <div class="meta-label">Releases Shipped</div>
+              <div class="meta-value">4 Releases (v1.04 – v1.07)</div>
+            </div>
+            <div>
+              <div class="meta-label">Collaborators</div>
+              <div class="meta-value">UX Lead, PO, Engineering, Research</div>
+            </div>
+            <div>
+              <div class="meta-label">Platforms &amp; Craft</div>
+              <div class="meta-value">Web / Desktop · Flows, Figma Prototypes, Design QA</div>
+            </div>
+          </div>
+        </header>
+
+        <div class="kpi-strip cols-3">
+          <div class="kpi-card">
+            <div class="kpi-value">4</div>
+            <div class="kpi-label">Consecutive production releases shipped (v1.04 to v1.07)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">6 + 4</div>
+            <div class="kpi-label">Core design system components (6 redesigned, 4 built new)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">5+</div>
+            <div class="kpi-label">Countries covered in on-site contextual inquiry &amp; remote testing</div>
+          </div>
+        </div>
+
+        <!-- Challenge & Research Approach -->
+        <section class="case-section">
+          <div class="two-col">
+            <div class="info-card">
+              <div class="case-section-label">01 · The Challenge</div>
+              <h2 class="case-h2" style="font-size: 20px;">Visual debt working against real-time lab triage</h2>
+              <p>
+                When navify® Monitoring returned to active development, it carried years of
+                legacy UI debt: a high-glare dark backdrop, low-contrast type, arbitrary pink
+                and yellow fills, and zero visual alignment with either the navify® product
+                family or the physical cobas® instrument UIs technicians used all day. For
+                lab staff monitoring urgent patient samples in real time, critical delays
+                were buried in visual noise, while an internal assumption held that the
+                product should stay strictly "view-only."
+              </p>
+            </div>
+            <div class="info-card">
+              <div class="case-section-label">02 · Research &amp; Systems Approach</div>
+              <h2 class="case-h2" style="font-size: 20px;">Pairing continuous mixed-methods research with component reuse</h2>
+              <p>
+                I ran continuous mixed-methods research alongside active sprint delivery,
+                combining on-site contextual inquiry in the Netherlands with remote usability
+                sessions, desirability studies, and A/B tests with US and international lab
+                professionals. Together with the UX Lead, I pitched the navify® design system
+                migration to engineering as reusable component velocity and to business
+                stakeholders as instant product-family recognition, delivering high-fidelity
+                Figma prototypes for both usability validation and design QA.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Interactive Before / After Comparison -->
+        <section class="case-section">
+          <div class="case-section-label">03 · Interactive Redesign Comparison</div>
+          <h2 class="case-h2">From legacy visual noise (v1.04) to high-contrast clinical triage (v1.07)</h2>
+          <p class="case-p">
+            Drag the divider below or switch between full-screen views to compare the legacy
+            v1.04 dashboard against the shipped v1.07 redesign built on the navify® component system.
+          </p>
+
+          <div id="navify-compare" class="compare-shell" data-mode="slider">
+            <div class="compare-toolbar">
+              <div class="segmented" role="group" aria-label="Comparison view mode">
+                <button type="button" class="seg-btn is-active" data-compare-mode="slider">Interactive Slider</button>
+                <button type="button" class="seg-btn" data-compare-mode="v104">v1.04 Legacy</button>
+                <button type="button" class="seg-btn" data-compare-mode="v107">v1.07 Shipped</button>
+              </div>
+              <span class="compare-hint">Drag handle left / right to compare</span>
+            </div>
+
+            <div class="compare-stage">
+              <div class="compare-layer">
+                <img src="assets/navify-v107.jpg" alt="navify Monitoring v1.07 redesigned dashboard" />
+              </div>
+              <div class="compare-layer compare-before">
+                <img src="assets/navify-v104.jpg" alt="navify Monitoring v1.04 legacy dashboard" />
+              </div>
+              <span class="compare-badge left">v1.04 · Legacy</span>
+              <span class="compare-badge right">v1.07 · Shipped</span>
+              <div class="compare-divider" aria-hidden="true"></div>
+              <div class="compare-handle" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <path d="M9 18l-6-6 6-6M15 6l6 6-6 6" />
+                </svg>
+              </div>
+              <input
+                type="range"
+                min="5"
+                max="95"
+                value="50"
+                class="compare-range"
+                aria-label="Slide to compare v1.04 legacy UI with v1.07 redesigned UI"
+              />
+            </div>
+
+            <div class="compare-single" data-img="v104">
+              <img
+                src="assets/navify-v104.jpg"
+                alt="navify Monitoring v1.04 legacy dashboard"
+                data-zoom
+                data-caption="navify® Monitoring v1.04: Legacy interface prior to design system migration"
+              />
+            </div>
+            <div class="compare-single" data-img="v107">
+              <img
+                src="assets/navify-v107.jpg"
+                alt="navify Monitoring v1.07 redesigned dashboard"
+                data-zoom
+                data-caption="navify® Monitoring v1.07: Shipped redesign on the navify® design system (click to zoom)"
+              />
+            </div>
+          </div>
+
+          <div class="two-col" style="margin-top: 24px;">
+            <div class="info-card elevated">
+              <div class="guidance-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 3a9 9 0 0 0 0 18V3z" fill="currentColor" fill-opacity="0.25" />
+                </svg>
+              </div>
+              <h3 class="case-h3">1. Semantic Color &amp; Accessibility</h3>
+              <p>
+                Replaced arbitrary pink/gray alert row backgrounds with standardized crimson
+                (Late/Alarm), amber (Warning), and green (Good) status pills paired with
+                distinct iconography so urgency never relies on color alone.
+              </p>
+            </div>
+            <div class="info-card elevated">
+              <div class="guidance-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+              </div>
+              <h3 class="case-h3">2. Distance-Readable Visual Hierarchy</h3>
+              <p>
+                Removed the distracting dark node wallpaper and tightened typography, column
+                alignment, and card padding so technicians can scan sample delays from across
+                a brightly lit lab floor.
+              </p>
+            </div>
+            <div class="info-card elevated">
+              <div class="guidance-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="7" height="7" rx="1" />
+                  <rect x="14" y="3" width="7" height="7" rx="1" />
+                  <rect x="14" y="14" width="7" height="7" rx="1" />
+                  <rect x="3" y="14" width="7" height="7" rx="1" />
+                </svg>
+              </div>
+              <h3 class="case-h3">3. 6 Redesigned + 4 New Components</h3>
+              <p>
+                Rebuilt all 6 core monitoring widgets (Late Samples, TAT, Workload, Out of
+                Range, Connectivity, Throughput) and added 4 new components (including
+                Calibration QC), cutting design-to-engineering clarification cycles every sprint.
+              </p>
+            </div>
+            <div class="info-card elevated">
+              <div class="guidance-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="3" width="20" height="14" rx="2" />
+                  <line x1="8" y1="21" x2="16" y2="21" />
+                  <line x1="12" y1="17" x2="12" y2="21" />
+                </svg>
+              </div>
+              <h3 class="case-h3">4. Unified Instrument Ecosystem</h3>
+              <p>
+                Aligned status semantics, badges, and terminology with physical cobas®
+                analyzers so technicians switch effortlessly between the monitoring dashboard
+                and instrument touchscreens.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Deep Dive: Late Sample Tracking -->
+        <section class="case-section">
+          <div class="case-section-label">04 · Interaction Deep Dive</div>
+          <h2 class="case-h2">Late Sample Tracking: Challenging "View-Only" Across 4 Releases</h2>
+          <p class="case-p">
+            The clearest shift in user value happened inside the Late Sample Tracking widget.
+            Contextual inquiry revealed technicians weren't passively watching counts. They
+            needed to hunt down specific delayed patient tubes immediately. Using research
+            evidence to push back on the internal "view-only" constraint, we evolved the
+            widget into an actionable clinical triage tool across four shipped releases.
+            <em>Click any screen to inspect full size.</em>
+          </p>
+
+          <div class="evolution-grid">
+            <div class="evo-card">
+              <div class="evo-img-wrap">
+                <img
+                  src="assets/lst-v104.png"
+                  alt="Late Sample Tracking v1.04 view-only list"
+                  data-zoom
+                  data-caption="v1.04: View-only truncated list; technicians could not scroll or inspect blocked tubes."
+                />
+              </div>
+              <div class="evo-body">
+                <span class="evo-version">v1.04 · Baseline</span>
+                <h3 class="evo-title">View-only &amp; Truncated</h3>
+                <p class="evo-text">
+                  Static list cut off at "3 samples more." Staff saw a red count at the top
+                  but had zero way to reach or inspect blocked samples.
+                </p>
+              </div>
+            </div>
+
+            <div class="evo-card">
+              <div class="evo-img-wrap">
+                <img
+                  src="assets/lst-v105.png"
+                  alt="Late Sample Tracking v1.05 clickable and searchable"
+                  data-zoom
+                  data-caption="v1.05: Unlocked full scrolling, direct sample ID search, and clickable rows."
+                />
+              </div>
+              <div class="evo-body">
+                <span class="evo-version">v1.05 · Paradigm Shift</span>
+                <h3 class="evo-title">Clickable &amp; Searchable</h3>
+                <p class="evo-text">
+                  Challenged the view-only assumption: unlocked full scrolling, interactive
+                  rows, and direct sample ID search for high-volume shifts.
+                </p>
+              </div>
+            </div>
+
+            <div class="evo-card">
+              <div class="evo-img-wrap">
+                <img
+                  src="assets/lst-v106.png"
+                  alt="Late Sample Tracking v1.06 design system rebuild"
+                  data-zoom
+                  data-caption="v1.06: Rebuilt on the navify® design system with side-by-side severity counters and one-click ID copy."
+                />
+              </div>
+              <div class="evo-body">
+                <span class="evo-version">v1.06 · System Migration</span>
+                <h3 class="evo-title">Design System Rebuild</h3>
+                <p class="evo-text">
+                  Split stacked bars into side-by-side Late/Warning counters with icons,
+                  high-contrast delay badges, and one-click sample ID copy.
+                </p>
+              </div>
+            </div>
+
+            <div class="evo-card">
+              <div class="evo-img-wrap">
+                <img
+                  src="assets/lst-v107.png"
+                  alt="Late Sample Tracking v1.07 deeper troubleshooting with external IDs and open tests"
+                  data-zoom
+                  data-caption="v1.07: Added lab-floor external IDs and open test counts per tube for root-cause troubleshooting."
+                />
+              </div>
+              <div class="evo-body">
+                <span class="evo-version">v1.07 · Root-Cause Triage</span>
+                <h3 class="evo-title">Deeper Troubleshooting</h3>
+                <p class="evo-text">
+                  Adopted external sample IDs technicians use on the floor and surfaced open
+                  test counts per tube to spot stalled analyzers instantly.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Impact & Direct Manager Quote -->
+        <section class="case-section">
+          <div class="case-section-label">05 · Impact &amp; Endorsement</div>
+          <h2 class="case-h2">Faster sprint handoffs and a product shift from maintenance to growth</h2>
+          <p class="case-p">
+            Shipped 4 consecutive production releases (v1.04–v1.07) while standardizing the
+            front-end on reusable navify® components, measurably reducing design-to-engineering
+            clarification overhead per sprint and shifting the product from passive display to active triage.
+          </p>
+
+          <blockquote class="quote-block">
+            <p class="quote-text">
+              "Seda is an exceptional UX designer who transformed our product from a
+              resource-constrained maintenance effort into a high-revenue generator. In a
+              team with diverse and sometimes conflicting opinions, she used structured UX
+              methodologies, running experiments and bringing quantitative and qualitative
+              data to the table to push back the overwhelming decision of the 'view-only'
+              product. The step of advancing became the foundation of revenue growth later on."
+            </p>
+            <cite class="quote-author">
+              <strong>Qilei Ge</strong>, UX Lead, Roche Diagnostics (Direct Manager, LinkedIn Recommendation)
+            </cite>
+          </blockquote>
+        </section>
+
+        <nav class="case-nav" aria-label="Case study pagination">
+          <a href="#work" class="case-nav-btn">
+            <span class="case-nav-dir">← Overview</span>
+            <span class="case-nav-name">All Case Studies</span>
+          </a>
+          <a href="#global-launch-platform" class="case-nav-btn next">
+            <span class="case-nav-dir">Next Case Study →</span>
+            <span class="case-nav-name">02 · Global Launch Platform</span>
+          </a>
+        </nav>
+      </div>
+    </article>
+
+    <!-- ====================================================================
+         VIEW 2: CASE STUDY 02: GLOBAL LAUNCH PLATFORM
+         ==================================================================== -->
+    <article id="view-global-launch-platform" class="view">
+      <div class="container">
+        <div class="case-topbar">
+          <a href="#work" class="back-link">← Back to all case studies</a>
+        </div>
+
+        <header class="case-header">
+          <div class="eyebrow">Case Study 02 · Complex Workflow Redesign &amp; Research</div>
+          <h1 class="case-title">Global Launch Platform</h1>
+          <p class="confidential-note" style="margin: -4px 0 14px; font-family: var(--font-mono); font-size: 12px;">
+            Product name changed and visuals abstracted for confidentiality.
+          </p>
+          <p class="case-subtitle">
+            Simplifying regional compliance rules, search visibility, and notification
+            workflows to unblock global adoption across EMEA, LATAM, and APAC, paired with
+            pragmatic design-system guidance for an engineering-only team.
+          </p>
+
+          <div class="case-meta-grid">
+            <div>
+              <div class="meta-label">Role</div>
+              <div class="meta-value">UX Designer &amp; Researcher</div>
+            </div>
+            <div>
+              <div class="meta-label">Engagement</div>
+              <div class="meta-value">6 Months (2 Research-to-Delivery Cycles)</div>
+            </div>
+            <div>
+              <div class="meta-label">Global Scope</div>
+              <div class="meta-value">EMEA, LATAM &amp; APAC</div>
+            </div>
+            <div>
+              <div class="meta-label">Partners</div>
+              <div class="meta-value">Product Owner, Lead Programmer, Launch Excellence</div>
+            </div>
+          </div>
+        </header>
+
+        <div class="kpi-strip">
+          <div class="kpi-card">
+            <div class="kpi-value">15</div>
+            <div class="kpi-label">Qualitative user sessions across early and late launch phases</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">3</div>
+            <div class="kpi-label">Global regions represented across EMEA, LATAM, and APAC</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">3+ mos</div>
+            <div class="kpi-label">Dev implementation &amp; testing time saved via upfront UX documentation</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">4</div>
+            <div class="kpi-label">Core design-system foundations authored for an engineering-only team</div>
+          </div>
+        </div>
+
+        <!-- Challenge & Approach -->
+        <section class="case-section">
+          <div class="two-col">
+            <div class="info-card">
+              <div class="case-section-label">01 · The Challenge</div>
+              <h2 class="case-h2" style="font-size: 20px;">Scaling a regional tool across diverse global markets</h2>
+              <p>
+                An internal platform for coordinating product launches, originally built for
+                APAC, needed to scale globally across affiliates. Adoption was stalling:
+                regional teams hit compliance dead-ends, non-linear real-world launches
+                clashed with the tool's rigid data flow, and an unbranded interface lacked
+                the visual foundation needed to build trust across regions.
+              </p>
+            </div>
+            <div class="info-card">
+              <div class="case-section-label">02 · Research &amp; Design Process</div>
+              <h2 class="case-h2" style="font-size: 20px;">Two end-to-end cycles from field evidence to Figma specs</h2>
+              <p>
+                Embedded in a lean cross-functional team with the Product Owner and Lead
+                Programmer, I ran two research-to-delivery cycles across early and late launch
+                phases. Across 15 qualitative sessions in EMEA, LATAM, and APAC, I synthesized
+                core adoption blockers into prioritized, evidence-based requirements, designed
+                streamlined UI flows in Figma, and reviewed developer builds through delivery.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- High-Level NDA-Safe Summary of Outcomes -->
+        <section class="case-section">
+          <div class="case-section-label">03 · Key UX Outcomes (Summarized for Confidentiality)</div>
+          <h2 class="case-h2">Unblocking adoption through clearer flows and prioritized engineering scope</h2>
+          <p class="case-p">
+            Because internal product screens and specific market findings are confidential,
+            the work delivered to Product Management and Engineering is summarized at a
+            high level below.
+          </p>
+
+          <div class="three-col" style="margin-top: 20px;">
+            <div class="info-card elevated">
+              <h3 class="case-h3">1. Compliance &amp; Flexibility</h3>
+              <p>
+                Identified launch-blocking compliance dead-ends in regulated markets and
+                proposed explicit, auditable exemption paths so regional teams could move
+                forward without workarounds.
+              </p>
+            </div>
+            <div class="info-card elevated">
+              <h3 class="case-h3">2. Core Workflow Simplification</h3>
+              <p>
+                Redesigned high-friction interactions, clarifying search behavior, improving
+                cross-regional status visibility, and replacing disruptive pop-ups with a
+                calmer notification cadence.
+              </p>
+            </div>
+            <div class="info-card elevated">
+              <h3 class="case-h3">3. Prioritized UX Roadmap</h3>
+              <p>
+                Delivered structured usability and adoption reports with a High/Medium/Low
+                prioritization framework, allowing Engineering and Product to focus immediately
+                on the highest-leverage adoption fixes.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Design System Adoption Guidance -->
+        <section class="case-section">
+          <div class="case-section-label">04 · Design System Adoption Guidance</div>
+          <h2 class="case-h2">Empowering a developer-only team to ship a trustworthy Roche product</h2>
+          <p class="case-p">
+            Because the team had no dedicated visual designer after my engagement ended, I took
+            the initiative to author clear, developer-ready UI system guidance so engineering
+            could migrate the unbranded interface autonomously.
+          </p>
+
+          <!-- Clearly Labeled Illustrative Before / After UI Brand Migration Mockup -->
+          <div class="brand-specimen-grid">
+            <!-- Before: Off-Brand Legacy UI (Kollektiv + Muted Palette) -->
+            <div class="specimen-card">
+              <div class="specimen-bar">
+                <span>Legacy Unbranded UI</span>
+                <span class="wf-tag before">Before · Kollektiv</span>
+              </div>
+              <div class="specimen-app">
+                <div class="spec-rail legacy" aria-hidden="true">
+                  <span class="spec-rail-badge">APP</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" opacity="0.75"><path d="M3 10l9-7 9 7v11H3z"/></svg>
+                </div>
+                <div class="spec-main legacy-type">
+                  <div class="spec-header-row">
+                    <div class="spec-app-title legacy">Launch Overview</div>
+                    <span class="spec-cta-legacy">+ NEW</span>
+                  </div>
+                  <div class="spec-search legacy">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+                    <span>Search...</span>
+                  </div>
+                  <div class="spec-item-card legacy">
+                    <div class="spec-item-title legacy">Sample Product Rollout</div>
+                    <div class="spec-item-meta" style="color: #8896a8;">Region: EMEA | Status: Planning</div>
+                    <div class="spec-activity-row">
+                      <span class="spec-mini-pill legacy" style="color: #7ea873;"><span class="spec-dot" style="background: #87b57b;"></span>Readiness</span>
+                      <span class="spec-mini-pill legacy" style="color: #937ec9;"><span class="spec-dot" style="background: #9a85cf;"></span>Strategy</span>
+                      <span class="spec-mini-pill legacy" style="color: #b88a5a;"><span class="spec-dot" style="background: #c49360;"></span>Enablement</span>
+                      <span class="spec-mini-pill legacy" style="color: #b5657e;"><span class="spec-dot" style="background: #c26f89;"></span>Compliance</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="spec-footer-strip">
+                <div class="spec-swatches" aria-label="Off-brand muted palette">
+                  <span class="spec-swatch" style="background: #4f7db5;" title="Washed Steel Blue"></span>
+                  <span class="spec-swatch" style="background: #4b6587;" title="Muted Slate"></span>
+                  <span class="spec-swatch" style="background: #9a85cf;" title="Muted Lavender"></span>
+                  <span class="spec-swatch" style="background: #c49360;" title="Muted Tan"></span>
+                  <span class="spec-swatch" style="background: #c26f89;" title="Muted Rose"></span>
+                  <span class="spec-swatch" style="background: #87b57b;" title="Muted Sage"></span>
+                </div>
+                <span class="spec-font-tag">Kollektiv · Muted off-brand</span>
+              </div>
+            </div>
+
+            <!-- After: Roche Brand-Aligned Proposal (Roche Sans + Official Tokens) -->
+            <div class="specimen-card">
+              <div class="specimen-bar">
+                <span>Brand-Aligned Proposal</span>
+                <span class="wf-tag after">After · Roche Sans</span>
+              </div>
+              <div class="specimen-app">
+                <div class="spec-rail roche" aria-hidden="true">
+                  <span class="spec-rail-badge">APP</span>
+                  <span class="spec-rail-active">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10l9-7 9 7v11H3z"/></svg>
+                  </span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" opacity="0.85"><polygon points="12 2 15 9 22 9 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9 9 9 12 2"/></svg>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" opacity="0.85"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/></svg>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" opacity="0.85"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8"/></svg>
+                </div>
+                <div class="spec-main brand-type">
+                  <div class="spec-header-row">
+                    <div class="spec-app-title roche">Launch Overview</div>
+                    <span class="spec-cta-brand">New Launch</span>
+                  </div>
+                  <div class="spec-tabs">
+                    <span class="spec-tab-active roche">My Projects</span>
+                    <span>All Regions</span>
+                  </div>
+                  <div class="spec-search roche">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#0b41cd" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+                    <span>Search across global launches</span>
+                  </div>
+                  <div class="spec-item-card roche">
+                    <div class="spec-item-title roche">Sample Product Rollout</div>
+                    <div class="spec-item-meta">EMEA · Active Planning</div>
+                    <div class="spec-activity-row">
+                      <span class="spec-mini-pill roche" style="background: #edf7e8; color: #3d6e1f;"><span class="spec-dot" style="background: #59982f;"></span>Readiness</span>
+                      <span class="spec-mini-pill roche" style="background: #f6e8fa; color: #82009b;"><span class="spec-dot" style="background: #82009b;"></span>Strategy</span>
+                      <span class="spec-mini-pill roche" style="background: #fff1e6; color: #c95600;"><span class="spec-dot" style="background: #fa6e00;"></span>Enablement</span>
+                      <span class="spec-mini-pill roche" style="background: #fdecec; color: #b80f0a;"><span class="spec-dot" style="background: #b80f0a;"></span>Compliance</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="spec-footer-strip">
+                <div class="spec-swatches" aria-label="Official Roche brand palette">
+                  <span class="spec-swatch" style="background: #0B41CD;" title="Roche Blue #0B41CD"></span>
+                  <span class="spec-swatch" style="background: #022366;" title="Roche Dark Blue #022366"></span>
+                  <span class="spec-swatch" style="background: #82009B;" title="Brand Purple"></span>
+                  <span class="spec-swatch" style="background: #FA6E00;" title="Brand Orange"></span>
+                  <span class="spec-swatch" style="background: #B80F0A;" title="Brand Red"></span>
+                  <span class="spec-swatch" style="background: #59982F;" title="Brand Green"></span>
+                </div>
+                <span class="spec-font-tag">Roche Sans · Official tokens</span>
+              </div>
+            </div>
+          </div>
+          <p class="confidential-note" style="margin-top: 6px; margin-bottom: 20px;">
+            Illustrative mockup with placeholder data showing the color token, navigation, and typography shift from Kollektiv to Roche Sans (not actual internal screens).
+          </p>
+
+          <div class="guidance-grid">
+            <div class="guidance-card">
+              <div class="guidance-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="13.5" cy="6.5" r="2.5" /><circle cx="17.5" cy="10.5" r="2.5" /><circle cx="8.5" cy="7.5" r="2.5" /><circle cx="6.5" cy="12.5" r="2.5" />
+                  <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.9 0 1.6-.7 1.6-1.6 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.7-1.6 1.6-1.6H16c3.3 0 6-2.7 6-6 0-4.9-4.5-8.6-10-8.6z" />
+                </svg>
+              </div>
+              <h3 class="case-h3">Color Tokens</h3>
+              <p class="wf-note">Defined a semantic core palette and replaced ad-hoc legacy gradients with solid, accessible brand tokens.</p>
+            </div>
+            <div class="guidance-card">
+              <div class="guidance-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="4 7 4 4 20 4 20 7" /><line x1="9" y1="20" x2="15" y2="20" /><line x1="12" y1="4" x2="12" y2="20" />
+                </svg>
+              </div>
+              <h3 class="case-h3">Typography Migration</h3>
+              <p class="wf-note">Mapped legacy font sizes and weights onto corporate typography scales for cleaner table and form hierarchy.</p>
+            </div>
+            <div class="guidance-card">
+              <div class="guidance-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="7" height="7" /><rect x="14" y="3" width="7" height="7" /><rect x="14" y="14" width="7" height="7" /><rect x="3" y="14" width="7" height="7" />
+                </svg>
+              </div>
+              <h3 class="case-h3">Component Mapping</h3>
+              <p class="wf-note">Matched bespoke screens (search bars, forms, cards, alerts) directly to enterprise design system components.</p>
+            </div>
+            <div class="guidance-card">
+              <div class="guidance-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2" /><polyline points="2 17 12 22 22 17" /><polyline points="2 12 12 17 22 12" />
+                </svg>
+              </div>
+              <h3 class="case-h3">Icon Library Alignment</h3>
+              <p class="wf-note">Consolidated scattered custom assets onto the official enterprise icon library for consistent visual cues.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Impact & Stakeholder Quote -->
+        <section class="case-section">
+          <div class="case-section-label">05 · Impact &amp; Endorsement</div>
+          <h2 class="case-h2">Adopted directly into the IT roadmap and elevated organizational trust</h2>
+
+          <blockquote class="quote-block">
+            <p class="quote-text">
+              "She rolled up her sleeves and owned the research end-to-end from minute 1:
+              understanding user needs, translating them into product requirements, and
+              delivering crystal-clear documentation and prototypes for development saved
+              our IT team (and myself) at least 3 months of implementation attempts and
+              testing. As a self-initiative during the last month of her assignment, she
+              owned the platform's branding direction... Impact: End users started taking
+              the platform more seriously."
+            </p>
+            <cite class="quote-author">
+              <strong>Juan Sanz</strong>, Launch Excellence, Roche Diagnostics (LinkedIn Recommendation)
+            </cite>
+          </blockquote>
+        </section>
+
+        <nav class="case-nav" aria-label="Case study pagination">
+          <a href="#navify-monitoring" class="case-nav-btn">
+            <span class="case-nav-dir">← Previous</span>
+            <span class="case-nav-name">01 · navify® Monitoring</span>
+          </a>
+          <a href="#immersive-stage" class="case-nav-btn next">
+            <span class="case-nav-dir">Next Case Study →</span>
+            <span class="case-nav-name">03 · Immersive Stage</span>
+          </a>
+        </nav>
+      </div>
+    </article>
+
+    <!-- ====================================================================
+         VIEW 3: CASE STUDY 03: IMMERSIVE STAGE
+         ==================================================================== -->
+    <article id="view-immersive-stage" class="view">
+      <div class="container">
+        <div class="case-topbar">
+          <a href="#work" class="back-link">← Back to all case studies</a>
+        </div>
+
+        <header class="case-header">
+          <div class="eyebrow">Case Study 03 · 0→1 Platform Productization &amp; Spatial UX</div>
+          <h1 class="case-title">Immersive Stage</h1>
+          <p class="case-subtitle">
+            Transforming a manual, facilitator-dependent spatial room into a self-serve
+            simulation platform, designing its remote-control dashboard, intake SOPs, and
+            lightweight Figma &amp; AI web prototyping pipelines that tripled annual usage.
+          </p>
+
+          <div class="case-meta-grid">
+            <div>
+              <div class="meta-label">Role</div>
+              <div class="meta-value">UX Designer &amp; Spatial Platform Lead (Product Owner)</div>
+            </div>
+            <div>
+              <div class="meta-label">Timeline</div>
+              <div class="meta-value">Jan 2026 – Present</div>
+            </div>
+            <div>
+              <div class="meta-label">Scale</div>
+              <div class="meta-value">36 Sessions in 2026 YTD · Weekly Cadence</div>
+            </div>
+            <div>
+              <div class="meta-label">Prototyping Stack</div>
+              <div class="meta-value">Figma Stage Kit, Claude Code, Gemini, Spatial Projection</div>
+            </div>
+          </div>
+        </header>
+
+        <div class="kpi-strip">
+          <div class="kpi-card">
+            <div class="kpi-value">39%</div>
+            <div class="kpi-label">Self-serve sessions in 2026 (up from 0%, 14 of 36 run autonomously)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">3×</div>
+            <div class="kpi-label">Annual usage growth (8 in 2024 → 12 in 2025 → 36 in 2026 YTD)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">4</div>
+            <div class="kpi-label">Modular 1:1 environments (Core Lab, Molecular, Near-Patient, Pathology)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">1st</div>
+            <div class="kpi-label">Global Customer Advisory Board hosted directly on the platform</div>
+          </div>
+        </div>
+
+        <!-- Real Platform Photos -->
+        <section class="case-section">
+          <div class="case-section-label">01 · The Spatial Experience</div>
+          <h2 class="case-h2">Validating hardware, digital UIs, and workflows at 1:1 scale before code</h2>
+          <p class="case-p">
+            The Immersive Stage projects full 1:1 laboratories and clinical rooms so teams can
+            walk through physical-digital touchpoints (desktop screens, tablets, alarms, and
+            analyzer placement) while design changes still cost almost nothing.
+          </p>
+
+          <div class="media-grid-2">
+            <figure class="figure-card">
+              <img
+                src="assets/immersive-tablet.jpg"
+                alt="User holding tablet controller in front of 1:1 projected lab wall (tablet display redacted for confidentiality)"
+                data-zoom
+                data-caption="Testing multi-device clinical workflows: portable tablet controller paired with 1:1 projected lab walls (tablet UI redacted for confidentiality)."
+              />
+              <figcaption>
+                Multi-platform touchpoint testing: pairing portable tablet interfaces with 1:1 projected lab walls <em>(tablet display redacted)</em>.
+              </figcaption>
+            </figure>
+
+            <figure class="figure-card">
+              <img
+                src="assets/immersive-room.jpg"
+                alt="Wide architectural view of the Immersive Stage room with dual-wall projections and workstation"
+                data-zoom
+                data-caption="The calibrated Immersive Stage facility supporting dual-wall 1:1 projections and live remote control."
+              />
+              <figcaption>
+                Calibrated dual-wall spatial facility enabling usability studies, co-creation workshops, and executive reviews.
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <!-- Bottleneck to Self-Serve Operating Model -->
+        <section class="case-section">
+          <div class="case-section-label">02 · Breaking the Capacity Bottleneck</div>
+          <h2 class="case-h2">Replacing heavy game-engine setup with self-serve tools &amp; AI prototyping</h2>
+          <p class="case-p">
+            As demand surged toward a weekly cadence across 15+ product lines, 100% of sessions
+            originally required me personally to configure projectors, build Unity scenes, and
+            moderate live, creating an unscalable bottleneck. To unlock scale, I redesigned
+            both the tooling and the operating model:
+          </p>
+
+          <div class="three-col" style="margin-top: 24px;">
+            <div class="info-card elevated">
+              <h3 class="case-h3">1. Remote-Control Dashboard</h3>
+              <p>
+                Designed a clean remote-control moderation dashboard so partner UX teams can
+                trigger scenarios, switch projected states, and run sessions without technical
+                assistance.
+              </p>
+            </div>
+            <div class="info-card elevated">
+              <h3 class="case-h3">2. Figma &amp; AI Web Prototyping</h3>
+              <p>
+                Replaced slow game-engine bottlenecks with a plug-and-play Figma Stage Kit and
+                lightweight AI-assisted web prototypes (Claude Code, Gemini), compressing concept
+                setup from weeks to hours.
+              </p>
+            </div>
+            <div class="info-card elevated">
+              <h3 class="case-h3">3. Self-Serve SOPs &amp; Co-Funding</h3>
+              <p>
+                Authored onboarding guides, hosted 4 hands-on team trainings, and established a
+                co-funding model where sponsoring teams fund reusable 1:1 environments inherited
+                across R&amp;D.
+              </p>
+            </div>
+          </div>
+
+          <!-- Growth Trajectory + Operating Blueprint -->
+          <div class="two-col" style="margin-top: 28px;">
+            <div class="chart-card">
+              <div class="case-section-label">Platform Growth Trajectory</div>
+              <h3 class="case-h3" style="margin-bottom: 18px;">Annual Sessions &amp; Self-Serve Shift</h3>
+              <div class="bar-row">
+                <span class="bar-year">2024</span>
+                <div class="bar-track">
+                  <div class="bar-fill" style="width: 22%;">8</div>
+                </div>
+                <span class="bar-count">8 sessions</span>
+              </div>
+              <div class="bar-row">
+                <span class="bar-year">2025</span>
+                <div class="bar-track">
+                  <div class="bar-fill" style="width: 33%;">12</div>
+                </div>
+                <span class="bar-count">12 sessions</span>
+              </div>
+              <div class="bar-row">
+                <span class="bar-year">2026 YTD</span>
+                <div class="bar-track">
+                  <div class="bar-fill" style="width: 61%;">22 Hosted</div>
+                  <div class="bar-fill self-serve" style="width: 39%;">14 Self-Serve</div>
+                </div>
+                <span class="bar-count"><strong>36 (3×)</strong></span>
+              </div>
+              <p class="wf-note" style="margin-top: 16px;">
+                2026 breakdown: 9 usability studies, 11 co-creation workshops, and 9 executive
+                reviews, with one partner UX team completing 9 sessions autonomously.
+              </p>
+            </div>
+
+            <div class="chart-card">
+              <div class="case-section-label">Self-Serve Operating Blueprint</div>
+              <h3 class="case-h3" style="margin-bottom: 14px;">Clear Division of Ownership</h3>
+              <div class="two-col" style="gap: 14px;">
+                <div class="wf-mock-card">
+                  <strong style="font-size: 13px; color: var(--accent);">Platform Owns (Capability)</strong>
+                  <ul class="bullet-list" style="margin-top: 8px; font-size: 13px;">
+                    <li>Plug-and-play Figma Stage Kit</li>
+                    <li>Calibrated 1:1 projection hardware</li>
+                    <li>Remote-control dashboard</li>
+                    <li>Self-guided onboarding SOPs</li>
+                  </ul>
+                </div>
+                <div class="wf-mock-card">
+                  <strong style="font-size: 13px; color: var(--success);">Product Teams Own (Execution)</strong>
+                  <ul class="bullet-list" style="margin-top: 8px; font-size: 13px;">
+                    <li>Exporting UI into stage templates</li>
+                    <li>Independent session facilitation</li>
+                    <li>Participant recruitment &amp; agenda</li>
+                    <li>Roadmap decisions from findings</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Impact & Voices -->
+        <section class="case-section">
+          <div class="case-section-label">03 · Impact &amp; Stakeholder Feedback</div>
+          <h2 class="case-h2">Tripled usage and hosted the first global Customer Advisory Board</h2>
+          <p class="case-p">
+            In addition to shifting 39% of 2026 sessions to autonomous team execution, we
+            hosted five international customers on the platform for the first time during a
+            Pathology Customer Advisory Board, pairing 1:1 projected workflows with 1:25
+            3D-printed floor models to inform 10-year lab automation strategy.
+          </p>
+
+          <div class="two-col">
+            <blockquote class="quote-block">
+              <p class="quote-text">
+                "The event exceeded my expectations. It unlocked the spatial experience to
+                help us make critical decisions on commercial strategy and market positioning."
+              </p>
+              <cite class="quote-author">
+                <strong>International Product Manager</strong>, Pathology Customer Advisory Board
+              </cite>
+            </blockquote>
+
+            <blockquote class="quote-block">
+              <p class="quote-text">
+                "By immersing ourselves in the user context, we aligned cross-functional
+                teams around key pain points and current engineering constraints while
+                generating new ideas."
+              </p>
+              <cite class="quote-author">
+                <strong>Partner UX &amp; Product Team</strong>, Autonomous Self-Serve Adopter
+              </cite>
+            </blockquote>
+          </div>
+        </section>
+
+        <nav class="case-nav" aria-label="Case study pagination">
+          <a href="#global-launch-platform" class="case-nav-btn">
+            <span class="case-nav-dir">← Previous</span>
+            <span class="case-nav-name">02 · Global Launch Platform</span>
+          </a>
+          <a href="#cx-lab" class="case-nav-btn next">
+            <span class="case-nav-dir">Next Case Study →</span>
+            <span class="case-nav-name">04 · CX Lab &amp; Spatial Validation</span>
+          </a>
+        </nav>
+      </div>
+    </article>
+
+    <!-- ====================================================================
+         VIEW 4: CASE STUDY 04: CX LAB & SPATIAL VALIDATION
+         ==================================================================== -->
+    <article id="view-cx-lab" class="view">
+      <div class="container">
+        <div class="case-topbar">
+          <a href="#work" class="back-link">← Back to all case studies</a>
+        </div>
+
+        <header class="case-header">
+          <div class="eyebrow">Case Study 04 · UX Research Ops, VR Prototyping &amp; IA</div>
+          <h1 class="case-title">CX Lab &amp; Spatial Validation</h1>
+          <p class="case-subtitle">
+            Building Roche's internal UX validation service from scratch, scaling the
+            active participant pool 14× to 700+ users, directing 3 UX specialists, and
+            pioneering VR simulation and standardized research ops to catch UX flaws before code.
+          </p>
+
+          <div class="case-meta-grid">
+            <div>
+              <div class="meta-label">Role</div>
+              <div class="meta-value">UX Designer &amp; Acting CX Lab Lead</div>
+            </div>
+            <div>
+              <div class="meta-label">Timeline</div>
+              <div class="meta-value">2021 – 2026</div>
+            </div>
+            <div>
+              <div class="meta-label">Team Leadership</div>
+              <div class="meta-value">Directed 3 UX Specialists as Acting Lead</div>
+            </div>
+            <div>
+              <div class="meta-label">Methods</div>
+              <div class="meta-value">VR Usability Testing, Tree Testing, Research Ops, SOPs</div>
+            </div>
+          </div>
+        </header>
+
+        <div class="kpi-strip cols-3">
+          <div class="kpi-card">
+            <div class="kpi-value">50 → 700+</div>
+            <div class="kpi-label">Active volunteer test participant pool (14× global growth)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">60+</div>
+            <div class="kpi-label">Usability &amp; discovery studies enabled per year across R&amp;D</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-value">3</div>
+            <div class="kpi-label">UX specialists directed across high-priority validation pipelines</div>
+          </div>
+        </div>
+
+        <!-- Challenge & Service Architecture -->
+        <section class="case-section">
+          <div class="two-col">
+            <div class="info-card">
+              <div class="case-section-label">01 · The Challenge</div>
+              <h2 class="case-h2" style="font-size: 20px;">Slow, siloed, agency-dependent product validation</h2>
+              <p>
+                Across Roche R&amp;D, early validation was fragmented and expensive. Teams
+                relied on slow external agencies to recruit clinical users, hardware-software
+                programs waited months for physical prototypes before testing ergonomics or
+                UI layouts, and siloed portfolios lacked shared consent flows, SOPs, or
+                testing infrastructure.
+              </p>
+            </div>
+            <div class="info-card">
+              <div class="case-section-label">02 · Service Design &amp; Leadership</div>
+              <h2 class="case-h2" style="font-size: 20px;">Turning ad-hoc testing into a default R&amp;D habit</h2>
+              <p>
+                Starting from scratch, I helped build the CX Lab into a standardized internal
+                testing service: authoring intake SOPs and reusable study templates,
+                consolidating multi-region legal/privacy approvals into a single consent flow,
+                and growing our volunteer pool of lab technicians, clinicians, and specialists
+                14× from 50 to 700+. Stepping in repeatedly as Acting Lead, I directed a team
+                of 3 UX specialists supporting 60+ validation studies a year.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Visual Proof: VR Session + Unity Simulated Lab -->
+        <section class="case-section">
+          <div class="case-section-label">03 · Hands-On Validation in VR &amp; Information Architecture</div>
+          <h2 class="case-h2">Catching ergonomics, accessibility, and navigation flaws before hardware or code</h2>
+
+          <div class="three-col" style="margin-top: 24px;">
+            <figure class="figure-card">
+              <img
+                src="assets/cxlab-builder-ui.jpg"
+                alt="2D self-service Spatial Lab Builder interface for configuring lab layouts, instruments, sounds, and trigger areas"
+                data-zoom
+                data-caption="Step 1: Self-service 2D Spatial Lab Builder UI letting teams configure lab layouts, instruments, ambient sounds, and trigger areas before launching into VR."
+              />
+              <figcaption>
+                <strong>1. Configure:</strong> Self-service 2D Lab Builder UI for configuring layouts, sounds, and test triggers.
+              </figcaption>
+            </figure>
+
+            <figure class="figure-card">
+              <img
+                src="assets/cxlab-vr-lab.jpg"
+                alt="3D Unity VR diagnostic laboratory generated by the DIA UX Scenario Builder"
+                data-zoom
+                data-caption="Step 2: Generated 3D Unity VR diagnostic lab environment ready for early concept validation without physical mockups."
+              />
+              <figcaption>
+                <strong>2. Launch in 3D:</strong> Reusable Unity VR lab environment built for rapid spatial concept validation.
+              </figcaption>
+            </figure>
+
+            <figure class="figure-card">
+              <img
+                src="assets/cxlab-vr-session.jpg"
+                alt="Seda Tunali moderating a VR usability evaluation with a participant wearing a headset"
+                style="object-position: center 22%;"
+                data-zoom
+                data-caption="Step 3: Moderating a live formative VR usability test to validate clinical workflows before physical builds."
+              />
+              <figcaption>
+                <strong>3. Validate Live:</strong> Formative VR usability moderation testing hardware-UI ergonomics and workflows.
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <!-- Service Architecture Flow -->
+        <section class="case-section">
+          <div class="case-section-label">04 · Scalable Research Ops Architecture</div>
+          <h2 class="case-h2">Standardizing intake, privacy consent, and reusable testing toolkits</h2>
+
+          <figure class="figure-card" style="margin: 22px 0 24px;">
+            <img
+              src="assets/cxlab-portal-hero.jpg"
+              alt="CX Lab internal portal banner: Level up your product experience and strategy with feedback from 700+ users and HCPs"
+              style="aspect-ratio: auto;"
+              data-zoom
+              data-caption="CX Lab internal testing portal connecting R&D product teams directly to 700+ active users and healthcare professionals."
+            />
+            <figcaption>
+              Internal CX Lab service portal connecting cross-portfolio product teams to 700+ active clinical users and HCPs.
+            </figcaption>
+          </figure>
+
+          <div class="three-col" style="margin-top: 20px;">
+            <div class="info-card">
+              <h3 class="case-h3">1. Unified Privacy &amp; Consent</h3>
+              <p>
+                Consolidated fragmented regional legal/privacy requirements into one reusable
+                consent flow so international studies could launch in days instead of weeks.
+              </p>
+            </div>
+            <div class="info-card">
+              <h3 class="case-h3">2. Automated Intake &amp; SOPs</h3>
+              <p>
+                Built standardized request intake SOPs, participant matching workflows, and
+                VR moderation playbooks that scaled seamlessly across departments.
+              </p>
+            </div>
+            <div class="info-card">
+              <h3 class="case-h3">3. Community-Driven 700+ Pool</h3>
+              <p>
+                Grew the volunteer pool 14× (50 → 700+) across all regions through active
+                community engagement, delivering 60+ studies/year at a fraction of agency cost.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <nav class="case-nav" aria-label="Case study pagination">
+          <a href="#immersive-stage" class="case-nav-btn">
+            <span class="case-nav-dir">← Previous</span>
+            <span class="case-nav-name">03 · Immersive Stage</span>
+          </a>
+          <a href="#navify-monitoring" class="case-nav-btn next">
+            <span class="case-nav-dir">Back to First →</span>
+            <span class="case-nav-name">01 · navify® Monitoring</span>
+          </a>
+        </nav>
+      </div>
+    </article>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Seda Tunali</strong> · UX &amp; Interaction Designer · Zurich, Switzerland
+      </div>
+      <div class="footer-links">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a
+          href="https://www.linkedin.com/in/tunalis/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          LinkedIn ↗
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       LIGHTBOX MODAL
+       ====================================================================== -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button id="lightbox-close" type="button" class="lightbox-close" aria-label="Close image preview">×</button>
+    <div class="lightbox-inner">
+      <img id="lightbox-img" class="lightbox-img" src="" alt="" />
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
