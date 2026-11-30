@@ -4,6 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Seda Tunali | UX &amp; Interaction Designer</title>
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="googlebot" content="noindex, nofollow, noarchive" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <meta
     name="description"
     content="Portfolio of Seda Tunali, Interaction & UX Designer in Zurich. Turning complex, rule-heavy workflows into intuitive, scalable products across web, desktop, mobile-responsive, and spatial platforms."
@@ -23,7 +26,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="#home" class="brand" aria-label="Seda Tunali, Home">
-        <span class="brand-dot" aria-hidden="true"></span>
+        <img src="assets/favicon.svg" alt="" width="24" height="24" class="brand-mark" aria-hidden="true" />
         <span>Seda Tunali</span>
       </a>
 
@@ -41,20 +44,6 @@
       </nav>
 
       <div class="header-actions">
-        <button
-          id="print-pdf-btn"
-          type="button"
-          class="icon-btn"
-          title="Print or Save as PDF"
-        >
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <path d="M6 9V2h12v7" />
-            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
-            <rect x="6" y="14" width="12" height="8" />
-          </svg>
-          <span class="nav-hide-mobile">Save PDF</span>
-        </button>
-
         <button
           id="theme-toggle"
           type="button"
@@ -1128,9 +1117,152 @@
           </div>
         </section>
 
+        <!-- Spatial Wireframing & Self-Serve Storyboard -->
+        <section class="case-section">
+          <div class="case-section-label">02 · Spatial Wireframing &amp; Self-Serve Storyboard</div>
+          <h2 class="case-h2">From raw room constraints to a repeatable self-serve UX workflow</h2>
+          <p class="case-p">
+            Before turning the space into a self-serve platform, I mapped the room's physical
+            and ergonomic constraints from raw architectural blueprints through low-fidelity
+            spatial wireframes into the final zone layout separating live testing, moderation,
+            and stakeholder observation. Click any diagram to zoom.
+          </p>
+
+          <div class="three-col" style="margin-top: 22px;">
+            <figure class="figure-card">
+              <img
+                src="assets/stage-floorplan.jpg"
+                alt="Architectural floorplan showing initial room dimensions and power constraints"
+                class="fit-contain"
+                data-zoom
+                data-caption="Stage 1: Raw architectural room blueprint capturing physical dimensions and floor power-box constraints."
+              />
+              <figcaption>
+                <strong>1. Floorplan Constraints:</strong> Architectural room footprint, cabling, and sightline bounds.
+              </figcaption>
+            </figure>
+
+            <figure class="figure-card">
+              <img
+                src="assets/stage-wireframe.jpg"
+                alt="Low-fidelity 2D spatial wireframe mapping projection wall, control table, separator wall, and seating zones"
+                class="fit-contain"
+                data-zoom
+                data-caption="Stage 2: Low-fidelity 2D spatial wireframe defining the projection wall, stage control table, separator wall, and observer zone."
+              />
+              <figcaption>
+                <strong>2. Low-Fi Spatial Wireframe:</strong> Zoning projection wall, control desk, separator, and seating.
+              </figcaption>
+            </figure>
+
+            <figure class="figure-card">
+              <img
+                src="assets/stage-layout.jpg"
+                alt="Final top-down 2D room layout showing furniture, projectors, control station, and workshop area"
+                data-zoom
+                data-caption="Stage 3: Finalized 2D room layout balancing 1:1 lab simulation space with flexible workshop and executive review seating."
+              />
+              <figcaption>
+                <strong>3. Final 2D Room Layout:</strong> Balanced simulation stage, control station, and team collaboration zone.
+              </figcaption>
+            </figure>
+          </div>
+
+          <h3 class="case-h3" style="margin-top: 32px; margin-bottom: 4px;">Self-Serve Session Storyboard</h3>
+          <p class="case-p" style="font-size: 14.5px; margin-bottom: 0;">
+            How partner UX teams move from Figma screens to a live 1:1 validation session without waiting on dedicated technical setup.
+          </p>
+
+          <div class="storyboard-grid">
+            <div class="story-frame">
+              <div class="story-sketch" aria-hidden="true">
+                <svg viewBox="0 0 220 130" width="100%" height="100%">
+                  <rect x="14" y="14" width="192" height="102" rx="8" fill="var(--bg-elevated)" stroke="var(--border-strong)" stroke-dasharray="4 3" />
+                  <rect x="28" y="28" width="74" height="44" rx="5" fill="var(--accent-soft)" stroke="var(--accent)" />
+                  <text x="65" y="54" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="var(--accent)">1:1 WALL</text>
+                  <rect x="114" y="28" width="40" height="28" rx="4" fill="var(--bg-muted)" stroke="var(--border-strong)" />
+                  <text x="134" y="45" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" fill="var(--text-secondary)">TAB</text>
+                  <rect x="162" y="28" width="30" height="44" rx="4" fill="var(--bg-muted)" stroke="var(--border-strong)" />
+                  <text x="177" y="54" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" fill="var(--text-secondary)">MOB</text>
+                  <rect x="28" y="84" width="164" height="18" rx="4" fill="var(--bg-subtle)" stroke="var(--border)" />
+                  <text x="110" y="96" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" fill="var(--text-muted)">Select environment &amp; touchpoints</text>
+                </svg>
+              </div>
+              <div class="story-body">
+                <span class="story-step">Frame 01 · Plan</span>
+                <h4 class="story-title">Map Lab &amp; Devices</h4>
+                <p class="story-desc">Team picks a reusable 1:1 lab environment and maps which screens appear on the wall, desktop, or tablet.</p>
+              </div>
+            </div>
+
+            <div class="story-frame">
+              <div class="story-sketch" aria-hidden="true">
+                <svg viewBox="0 0 220 130" width="100%" height="100%">
+                  <rect x="18" y="18" width="84" height="94" rx="7" fill="var(--bg-elevated)" stroke="var(--border-strong)" />
+                  <text x="60" y="36" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" fill="var(--accent)">FIGMA KIT</text>
+                  <rect x="30" y="46" width="60" height="22" rx="4" fill="var(--accent-soft)" stroke="var(--accent-border)" />
+                  <rect x="30" y="76" width="60" height="22" rx="4" fill="var(--bg-muted)" stroke="var(--border)" />
+                  <path d="M108 65h22m-6-5l6 5-6 5" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect x="136" y="24" width="66" height="82" rx="7" fill="var(--bg-elevated)" stroke="var(--accent)" />
+                  <text x="169" y="52" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" fill="var(--text)">STAGE</text>
+                  <text x="169" y="66" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" fill="var(--text)">READY</text>
+                  <circle cx="169" cy="86" r="8" fill="var(--success-soft)" stroke="var(--success)" />
+                  <path d="M165.5 86l2.5 2.5 4.5-5" fill="none" stroke="var(--success)" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div class="story-body">
+                <span class="story-step">Frame 02 · Prep</span>
+                <h4 class="story-title">Load via Stage Kit</h4>
+                <p class="story-desc">Designers export UI frames into plug-and-play Figma templates or quick AI web prototypes in hours.</p>
+              </div>
+            </div>
+
+            <div class="story-frame">
+              <div class="story-sketch" aria-hidden="true">
+                <svg viewBox="0 0 220 130" width="100%" height="100%">
+                  <rect x="16" y="16" width="112" height="68" rx="6" fill="var(--accent-soft)" stroke="var(--accent)" />
+                  <text x="72" y="46" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="var(--accent)">1:1 PROJECTION</text>
+                  <text x="72" y="60" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" fill="var(--text-secondary)">Live Scenario State B</text>
+                  <rect x="138" y="42" width="66" height="72" rx="7" fill="var(--bg-elevated)" stroke="var(--border-strong)" />
+                  <text x="171" y="58" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="7.5" fill="var(--text-muted)">CONTROL</text>
+                  <rect x="148" y="66" width="46" height="12" rx="3" fill="var(--accent)" />
+                  <rect x="148" y="83" width="46" height="10" rx="3" fill="var(--bg-muted)" />
+                  <rect x="148" y="97" width="32" height="8" rx="3" fill="var(--bg-muted)" />
+                  <circle cx="48" cy="100" r="9" fill="var(--bg-elevated)" stroke="var(--text-secondary)" stroke-width="1.6" />
+                  <path d="M35 118c2-8 24-8 26 0" fill="none" stroke="var(--text-secondary)" stroke-width="1.6" />
+                </svg>
+              </div>
+              <div class="story-body">
+                <span class="story-step">Frame 03 · Run</span>
+                <h4 class="story-title">Facilitate Autonomously</h4>
+                <p class="story-desc">Moderator switches wall states from the remote-control dashboard while users test real lab movement.</p>
+              </div>
+            </div>
+
+            <div class="story-frame">
+              <div class="story-sketch" aria-hidden="true">
+                <svg viewBox="0 0 220 130" width="100%" height="100%">
+                  <rect x="20" y="20" width="180" height="90" rx="8" fill="var(--bg-elevated)" stroke="var(--border-strong)" />
+                  <rect x="34" y="34" width="68" height="26" rx="5" fill="var(--success-soft)" stroke="var(--success-border)" />
+                  <text x="68" y="50" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="600" fill="var(--success)">Validated Flow</text>
+                  <rect x="114" y="34" width="72" height="26" rx="5" fill="var(--warn-soft)" stroke="var(--warn-border)" />
+                  <text x="150" y="50" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.5" font-weight="600" fill="var(--warn)">Fix Pre-Code</text>
+                  <line x1="34" y1="74" x2="186" y2="74" stroke="var(--border)" />
+                  <text x="110" y="94" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="8.5" fill="var(--text-secondary)">PM + ENG + UX ALIGNED</text>
+                </svg>
+              </div>
+              <div class="story-body">
+                <span class="story-step">Frame 04 · Decide</span>
+                <h4 class="story-title">Iterate Before Code</h4>
+                <p class="story-desc">Cross-functional teams catch workflow and hardware friction early, feeding verified decisions into sprint backlogs.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
         <!-- Bottleneck to Self-Serve Operating Model -->
         <section class="case-section">
-          <div class="case-section-label">02 · Breaking the Capacity Bottleneck</div>
+          <div class="case-section-label">03 · Breaking the Capacity Bottleneck</div>
           <h2 class="case-h2">Replacing heavy game-engine setup with self-serve tools &amp; AI prototyping</h2>
           <p class="case-p">
             As demand surged toward a weekly cadence across 15+ product lines, 100% of sessions
@@ -1228,7 +1360,7 @@
 
         <!-- Impact & Voices -->
         <section class="case-section">
-          <div class="case-section-label">03 · Impact &amp; Stakeholder Feedback</div>
+          <div class="case-section-label">04 · Impact &amp; Stakeholder Feedback</div>
           <h2 class="case-h2">Tripled usage and hosted the first global Customer Advisory Board</h2>
           <p class="case-p">
             In addition to shifting 39% of 2026 sessions to autonomous team execution, we
@@ -1492,5 +1624,6 @@
   </div>
 
   <script src="script.js"></script>
+  <script data-goatcounter="https://sedatunali.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

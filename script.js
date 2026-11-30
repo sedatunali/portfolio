@@ -59,7 +59,7 @@
     return { view: "home", anchor: null };
   }
 
-  function renderRoute() {
+  function renderRoute(trackVisit) {
     const { view, anchor } = parseRoute();
 
     views.forEach((el) => {
@@ -74,6 +74,15 @@
       link.classList.toggle("active", active);
     });
 
+    if (
+      trackVisit &&
+      window.goatcounter &&
+      typeof window.goatcounter.count === "function"
+    ) {
+      const trackedPath = anchor ? `/#${anchor}` : `/${view}`;
+      window.goatcounter.count({ path: trackedPath });
+    }
+
     if (anchor) {
       const targetEl = document.getElementById(anchor);
       if (targetEl) {
@@ -87,8 +96,8 @@
     window.scrollTo({ top: 0, behavior: "instant" });
   }
 
-  window.addEventListener("hashchange", renderRoute);
-  renderRoute();
+  window.addEventListener("hashchange", () => renderRoute(true));
+  renderRoute(false);
 
   /* ------------------------------------------------------------------------
      3. Before / After Interactive Comparison Slider (navify Monitoring)

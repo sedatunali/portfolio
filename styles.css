@@ -175,12 +175,12 @@ button {
   color: var(--text);
 }
 
-.brand-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--accent);
+.brand-mark {
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
   flex-shrink: 0;
+  display: block;
 }
 
 .nav-links {
@@ -1702,6 +1702,82 @@ button {
   aspect-ratio: 16 / 10;
   object-fit: cover;
   cursor: zoom-in;
+}
+
+.figure-card img.fit-contain {
+  object-fit: contain;
+  background: #ffffff;
+  padding: 10px;
+}
+
+/* 4-Step UX Storyboard Strip */
+.storyboard-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.story-frame {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.story-sketch {
+  background: var(--bg-subtle);
+  border-bottom: 1px solid var(--border);
+  padding: 14px;
+  aspect-ratio: 16 / 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.story-body {
+  padding: 15px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.story-step {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.story-title {
+  font-size: 14.5px;
+  font-weight: 600;
+  margin: 0;
+  color: var(--text);
+}
+
+.story-desc {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+@media (max-width: 960px) {
+  .storyboard-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .storyboard-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .figure-card figcaption {
