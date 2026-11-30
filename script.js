@@ -100,7 +100,7 @@
   renderRoute(false);
 
   /* ------------------------------------------------------------------------
-     3. Before / After Interactive Comparison Slider (navify Monitoring)
+     3. Before / After Interactive Comparison Slider (Desktop + Mobile Touch)
      ------------------------------------------------------------------------ */
   const compareShell = document.getElementById("navify-compare");
   if (compareShell) {
@@ -109,19 +109,51 @@
     const modeBtns = compareShell.querySelectorAll("[data-compare-mode]");
 
     const updatePosition = (val) => {
-      stage.style.setProperty("--pos", `${val}%`);
+      const clamped = Math.max(5, Math.min(95, Number(val)));
+      stage.style.setProperty("--pos", `${clamped}%`);
+      if (range && Number(range.value) !== Math.round(clamped)) {
+        range.value = String(Math.round(clamped));
+      }
     };
 
     if (range && stage) {
       updatePosition(range.value);
       range.addEventListener("input", (e) => updatePosition(e.target.value));
+
+      // Smooth direct touch & pointer drag anywhere across the comparison stage
+      const setFromClientX = (clientX) => {
+        const rect = stage.getBoundingClientRect();
+        if (!rect.width) return;
+        const pct = ((clientX - rect.left) / rect.width) * 100;
+        updatePosition(pct);
+      };
+
+      let dragging = false;
+      stage.addEventListener("pointerdown", (e) => {
+        dragging = true;
+        if (stage.setPointerCapture) stage.setPointerCapture(e.pointerId);
+        setFromClientX(e.clientX);
+      });
+      stage.addEventListener("pointermove", (e) => {
+        if (!dragging) return;
+        setFromClientX(e.clientX);
+      });
+      const stopDrag = () => {
+        dragging = false;
+      };
+      stage.addEventListener("pointerup", stopDrag);
+      stage.addEventListener("pointercancel", stopDrag);
     }
 
     modeBtns.forEach((btn) => {
       btn.addEventListener("click", () => {
         const mode = btn.getAttribute("data-compare-mode");
         compareShell.setAttribute("data-mode", mode);
-        modeBtns.forEach((b) => b.classList.toggle("is-active", b === btn));
+        modeBtns.forEach((b) => {
+          const isMatch = b === btn;
+          b.classList.toggle("is-active", isMatch);
+          b.setAttribute("aria-pressed", String(isMatch));
+        });
       });
     });
   }
