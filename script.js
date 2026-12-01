@@ -74,13 +74,20 @@
       link.classList.toggle("active", active);
     });
 
-    if (
-      trackVisit &&
-      window.goatcounter &&
-      typeof window.goatcounter.count === "function"
-    ) {
+    if (trackVisit) {
       const trackedPath = anchor ? `/#${anchor}` : `/${view}`;
-      window.goatcounter.count({ path: trackedPath });
+      if (
+        window.goatcounter &&
+        typeof window.goatcounter.count === "function"
+      ) {
+        window.goatcounter.count({ path: trackedPath });
+      }
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "page_view", {
+          page_path: trackedPath,
+          page_title: `Seda Tunali | ${anchor || view}`,
+        });
+      }
     }
 
     if (anchor) {
